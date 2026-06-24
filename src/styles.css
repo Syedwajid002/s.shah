@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #111111;
+  background: #ffffff;
+  font-family: Inter, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.section-padding {
+  @apply px-5 py-20 sm:px-8 lg:px-12 lg:py-28;
+}
+
+.container-premium {
+  @apply mx-auto w-full max-w-7xl;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md bg-brand-red px-6 py-3 text-sm font-bold uppercase tracking-wide text-white shadow-lg shadow-red-900/20 transition hover:-translate-y-0.5 hover:bg-brand-lightRed focus:outline-none focus:ring-4 focus:ring-red-500/30;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md border border-white/40 px-6 py-3 text-sm font-bold uppercase tracking-wide text-white transition hover:-translate-y-0.5 hover:border-white hover:bg-white hover:text-brand-black focus:outline-none focus:ring-4 focus:ring-white/20;
+}
+
+.eyebrow {
+  @apply text-sm font-extrabold uppercase tracking-[0.22em] text-brand-red;
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(90deg, rgba(17, 17, 17, 0.92) 0%, rgba(17, 17, 17, 0.72) 45%, rgba(17, 17, 17, 0.4) 100%),
+    linear-gradient(180deg, rgba(17, 17, 17, 0.25), rgba(17, 17, 17, 0.7));
+}
